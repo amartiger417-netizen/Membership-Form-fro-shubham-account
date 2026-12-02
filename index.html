@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Library</title>
+</head>
+<body>
+
+  <!-- Library Header -->
+  <header>
+    <h1>Community Library</h1>
+    <p>Welcome to your neighborhood hub for books, digital resources, learning programs, and quiet study spaces.</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav aria-label="Primary Navigation">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#membership">Membership</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Featured Books Section -->
+    <section id="books">
+      <h2>Featured Books</h2>
+
+      <article>
+        <h3>The Midnight Library</h3>
+        <p>A captivating novel by Matt Haig exploring the infinite possibilities of life through a magical library that exists between life and death.</p>
+      </article>
+
+      <article>
+        <h3>Atomic Habits</h3>
+        <p>James Clear offers a practical framework for building good habits, breaking bad ones, and mastering the tiny behaviors that lead to remarkable results.</p>
+      </article>
+    </section>
+
+    <!-- Library Timings Aside -->
+    <aside>
+      <h2>Library Timings</h2>
+      <ul>
+        <li>Monday – Friday: 9 AM – 6 PM</li>
+        <li>Saturday: 10 AM – 4 PM</li>
+        <li>Sunday: Closed</li>
+      </ul>
+    </aside>
+
+    <!-- Membership Registration Section -->
+    <section id="membership">
+      <h2>Membership Registration</h2>
+      <form action="/register" method="post">
+        <div>
+          <label for="full-name">Name:</label>
+          <input type="text" id="full-name" name="name" required>
+        </div>
+
+        <div>
+          <label for="email-address">Email:</label>
+          <input type="email" id="email-address" name="email" required>
+        </div>
+
+        <div>
+          <label for="user-password">Password:</label>
+          <input type="password" id="user-password" name="password" required>
+        </div>
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>&copy; 2026 Community Library. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
